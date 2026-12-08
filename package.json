@@ -1,7 +1,6 @@
 {
   "name": "dsh-go-plugin-alias",
-  "version": "1.0.0",
-  "private": true,
+  "version": "1.0.1",
   "type": "module",
   "main": "lib/index.js",
   "description": "简单插件管理：集中查看插件、开关、起中文别名，并标记危险插件。只改本机别名表，不改插件包名，也不改 App 插件页显示的名字",
@@ -41,7 +40,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NIKHELLTNT/dsh-go-local-alias.git"
+    "url": "git+https://github.com/NIKHELLTNT/dsh-go-plugin-alias.git"
   },
   "keywords": [
     "dsh",
@@ -57,5 +56,9 @@
     "cordis.patch.yml",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "homepage": "https://github.com/NIKHELLTNT/dsh-go-plugin-alias#readme",
+  "bugs": {
+    "url": "https://github.com/NIKHELLTNT/dsh-go-plugin-alias/issues"
+  }
 }

@@ -12,6 +12,14 @@
 
 ## 安装
 
+**从 npm 安装（推荐，一行搞定）：**
+
+```sh
+dsh plugin --profile web add dsh-go-plugin-alias
+```
+
+**从源码安装：**
+
 ```sh
 git clone https://github.com/NIKHELLTNT/dsh-go-plugin-alias.git \
   ~/.dsh/dsh-go/plugins/dsh-go-plugin-alias
