@@ -117,6 +117,12 @@ rm -rf ~/.dsh/dsh-go/plugins/dsh-go-plugin-alias
 
 Drop the last line if you also want to delete your aliases.
 
+## Maintenance
+
+This is a personal tool shared **as-is**. I don't plan to maintain it.
+
+Feel free to fork, modify, fix or extend it — that's what the MIT license is for. Issues are disabled on purpose: no one will triage them, so don't file expecting a fix. If you hit a bug, fix it in your fork.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
